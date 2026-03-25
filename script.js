@@ -7,7 +7,7 @@ if (idade >= 60 || professor === "sim" || idoso === "sim") {
     alert("Tem direito");
     
 } else {
-    alert("nao tem direito");
+    alert("nao tem direito"); //editar para ver o merge
 }
 
 
